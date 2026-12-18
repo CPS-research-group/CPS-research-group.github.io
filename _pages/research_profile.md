@@ -70,6 +70,7 @@ a.a:active {color:#0000FF; text-decoration:none;}
 
 ## Conferences
    <ol>
+ 			<li class="a">Yuke Liao, Eduardo de Conto, Blaise Genest and Arvind Easwaran, "Real-Time Certification of Robustness for AE-DNNs with the Diff MILP Model", International Conference on Learning Representations (ICLR), 2027.</li> 
  			<li class="a">Raditya Chema Hafizh Pradigta, Remy Rigo-Mariani and Arvind Easwaran, "Demand-Fulfillment Trade-offs in a Joint Routing and Vehicle-to-Building Peak-Shaving Model", IEEE Power and Energy Society International Meeting (PES-IM), 2027.</li> 
    			<li class="a">Manoj Kumar Lenka, Chuanchao Gao and Arvind Easwaran, "Beamforming in Multi-User Wireless Systems with Data Rate Guarantees", International Conference on Real-Time Networks and Systems (RTNS), 2026.</li>   
    			<li class="a">Subrat Panda, Blaise Genest and Arvind Easwaran, "Neurosymbolic Reasoning with Incremental Knowledge for Sample Efficient Hierarchical Reinforcement Learning", European Conference on Machine Learning and Principles and Practice of Knowledge Discovery and Databases (ECML-PKDD), 2026.</li>
