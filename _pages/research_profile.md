@@ -70,6 +70,7 @@ a.a:active {color:#0000FF; text-decoration:none;}
 
 ## Conferences
    <ol>
+		  	<li class="a">Subrat Prasad Panda, Mohit Prashant and Arvind Easwaran, "CriOC: Criticality-Balanced Option-Critic via Distributional RL", International Conference on Autonomous Agents and Multi-Agent Systems (AAMAS) - Findings, 2027.</li>
  			<li class="a">Yuke Liao, Eduardo de Conto, Blaise Genest and Arvind Easwaran, "Real-Time Certification of Robustness for AE-DNNs with the Diff MILP Model", International Conference on Learning Representations (ICLR), 2027.</li> 
  			<li class="a">Raditya Chema Hafizh Pradigta, Remy Rigo-Mariani and Arvind Easwaran, "Demand-Fulfillment Trade-offs in a Joint Routing and Vehicle-to-Building Peak-Shaving Model", IEEE Power and Energy Society International Meeting (PES-IM), 2027.</li> 
    			<li class="a">Manoj Kumar Lenka, Chuanchao Gao and Arvind Easwaran, "Beamforming in Multi-User Wireless Systems with Data Rate Guarantees", International Conference on Real-Time Networks and Systems (RTNS), 2026.</li>   
